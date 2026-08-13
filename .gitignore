@@ -1,0 +1,27 @@
+# macOS Finder metadata
+.DS_Store
+
+# Runtime-specific metadata not included in the public package
+agents/openai.yaml
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python cache and local tooling artifacts
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor backups and swap files
+*~
+*.swp
+*.swo
